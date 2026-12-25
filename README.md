@@ -2,7 +2,7 @@
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00b894&height=180&section=header&text=Mukesh%20A&fontSize=48&fontColor=ffffff" width="100%" alt="Mukesh A" />
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00B894&center=true&vCenter=true&width=600&lines=Web+Application+Security;Manual+Web+Penetration+Testing;Building+DevSecOps+Tools;MSc+Cyber+Security+Student" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00B894&center=true&vCenter=true&width=600&lines=Web+Application+Security;Manual+Web+Penetration+Testing;Building+DevSecOps+Tools;Learning+Binary+Exploitation;MSc+Cyber+Security+Student" alt="Typing intro" />
  
 </div>
  
@@ -17,6 +17,7 @@
 name: Mukesh A
 handle: mukesh0x23
 focus: [Web AppSec, Manual Pentesting, DevSecOps]
+learning: Binary Exploitation
 building: Pipeline-Gate
 ```
  
@@ -49,7 +50,13 @@ A pipeline to find vulnerabilities in WordPress plugins using static and taint a
  
 ## 🌱 Currently learning
  
-Reverse engineering and how it connects to exploitation.
+- 💥 Binary exploitation on [pwn.college](https://pwn.college)
+- ⚙️ Low-level programming: C and x86-64 Assembly
+- 🔬 Reverse engineering and how it connects to exploitation
+ 
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Assembly](https://img.shields.io/badge/x86--64_Assembly-6E4C13?style=for-the-badge)
+![pwn.college](https://img.shields.io/badge/pwn.college-FFC627?style=for-the-badge&logoColor=black)
  
 ## 📊 GitHub stats
  
@@ -73,3 +80,4 @@ Reverse engineering and how it connects to exploitation.
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b894,100:0d1117&height=100&section=footer" width="100%" alt="" />
+ 
