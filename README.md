@@ -75,8 +75,8 @@ A pipeline to find vulnerabilities in WordPress plugins using static and taint a
  
 ## 📫 Connect
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-ID)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mukesh-a-811495375/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mukeshhh2005@gmail.com)
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b894,100:0d1117&height=100&section=footer" width="100%" alt="" />
  
