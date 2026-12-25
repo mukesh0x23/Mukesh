@@ -11,8 +11,7 @@
 - 🎓 MSc Cyber Security, Bharathiar University, Coimbatore (2025 – 2027)
 - 🎓 BCA, completed 2025
 - 🔐 Focus: web application security and manual web penetration testing
-- 📍 Virudhunagar, Tamil Nadu, India
- 
+  
 ```yaml
 name: Mukesh A
 handle: mukesh0x23
